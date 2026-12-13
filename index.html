@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaasthava Sree Sai Reddy N</title>
+  <meta name="description" content="Personal website of Vaasthava Sree Sai Reddy N — B.E. AI &amp; ML student in Bengaluru building OpenCV tools, CloudVault, and Android apps.">
+  <meta name="author" content="Vaasthava Sree Sai Reddy N">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="wordmark">Vaasthava Reddy</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#background">Background</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/Vaasthava_Resume.pdf" target="_blank" rel="noopener" class="nav-resume">Resume ↗</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme" title="Switch theme">
+          <span class="theme-label-light">Dark</span>
+          <span class="theme-label-dark">Light</span>
+        </button>
+        <button id="mobile-menu-btn" class="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-drawer">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#background">Background</a>
+      <a href="#skills">Skills &amp; Credentials</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/Vaasthava_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- INTRO -->
+    <section class="intro">
+      <div class="container intro-grid">
+        <div class="intro-copy">
+          <p class="eyebrow">Bengaluru, India · B.E. AI &amp; ML (Class of 2029)</p>
+          <h1>
+            Vaasthava Sree Sai Reddy N
+          </h1>
+          <p class="lead">
+            I build computer vision tools, encrypted cloud storage apps, and small software experiments in Python and Android.
+          </p>
+          <p class="bio">
+            I'm an Artificial Intelligence &amp; Machine Learning undergraduate at New Horizon College of Engineering.
+            Most of my time outside classes goes into turning ideas into working code—most recently an interactive OpenCV road-lane detection workbench and <strong>CloudVault</strong>, a biometric cloud storage system across web and Android. In May 2026 I published a paper in IJARCCE on cloud fingerprint authentication, and I also serve as a peer reviewer for the Indian Journal of Science and Technology.
+          </p>
+
+          <div class="intro-actions">
+            <a href="assets/Vaasthava_Resume.pdf" target="_blank" rel="noopener" class="btn-solid">Download Resume (PDF)</a>
+            <a href="https://github.com/Vaasthava" target="_blank" rel="noopener noreferrer" class="btn-line">GitHub</a>
+            <a href="https://www.linkedin.com/in/vaasthava-sree-sai-reddy-a09b55374" target="_blank" rel="noopener noreferrer" class="btn-line">LinkedIn</a>
+            <button type="button" class="btn-line copy-trigger" data-copy="vaasthavanhce@gmail.com">Copy email</button>
+          </div>
+        </div>
+
+        <aside class="intro-note" aria-label="Current snapshot">
+          <p class="note-label">Recent OpenCV project build</p>
+          <figure class="note-figure">
+            <img src="assets/opencv_composite.png" alt="OpenCV lane corridor overlay rendered on highway dashcam sample">
+            <figcaption>Road corridor isolation &amp; EMA-smoothed lane tracking from my OpenCV workbench.</figcaption>
+          </figure>
+          <dl class="quick-facts">
+            <div>
+              <dt>Degree</dt>
+              <dd>B.E. AI &amp; ML, NHCE Bengaluru</dd>
+            </div>
+            <div>
+              <dt>IJARCCE Paper</dt>
+              <dd><a href="https://doi.org/10.17148/IJARCCE.2026.15586" target="_blank" rel="noopener noreferrer">Fingerprint Cloud Storage (May 2026)</a></dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Python, OpenCV, Flask, SQLite, Kotlin/Java</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Selected Projects</h2>
+            <p class="section-sub">Things I've designed, coded, and tested myself.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="vision">OpenCV &amp; Vision</button>
+            <button type="button" class="filter-btn" data-filter="cloud">Cloud &amp; Security</button>
+            <button type="button" class="filter-btn" data-filter="web">Web &amp; Android</button>
+          </div>
+        </div>
+
+        <div class="project-list">
+          <!-- CloudVault -->
+          <article class="project-row reveal" data-categories="cloud vision web">
+            <div class="project-meta-col">
+              <span class="project-year">2026</span>
+              <span class="project-kind">Cloud Security · Web &amp; Android</span>
+              <div class="stack-inline">
+                Python · Flask · OpenCV · SQLite · AES-256 · Android (Java)
+              </div>
+            </div>
+            <div class="project-main-col">
+              <h3>CloudVault — Biometric Cloud Storage with Cryptographic Sharding</h3>
+              <p>
+                What started as an extension of my fingerprint cloud research turned into a full-stack encrypted vault built across a Flask backend, WebRTC browser frontend, and native Android app (<code>BiometricPrompt</code> + <code>AndroidKeyStore</code>).
+              </p>
+              <p>
+                Instead of relying on static passwords or single-file storage, CloudVault verifies 128-D facial embeddings (with LBP/ORB fallback and Laplacian/HSV/FFT/EAR anti-spoofing), binds encryption keys using a Reed-Solomon <code>RS(32,16)</code> fuzzy extractor, and splits AES-256-CBC files into 2-of-3 Shamir + XOR erasure-coded shards across three storage nodes. It also watches the camera after login to blur the screen if someone walks behind you, supports a separate decoy vault under duress, and emails Trap-Cam alerts after repeated failed attempts.
+              </p>
+              <div class="row-actions">
+                <button type="button" class="text-btn modal-open-btn" data-modal="modal-cloudvault">Read technical breakdown →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- OpenCV Project -->
+          <article class="project-row reveal" data-categories="vision web">
+            <div class="project-meta-col">
+              <span class="project-year">2026</span>
+              <span class="project-kind">Computer Vision · Flask UI</span>
+              <div class="stack-inline">
+                Python · OpenCV · NumPy · Flask · SQLite · HTML5 Canvas
+              </div>
+            </div>
+            <div class="project-main-col">
+              <h3>Road Region Isolation &amp; Lane Marking Detection Workbench</h3>
+              <p>
+                A CPU-friendly OpenCV pipeline paired with a Flask calibration interface for isolating the forward drivable road surface and tracking lane lines across daylight, shadowed suburban, and curved night dashcam clips.
+              </p>
+              <p>
+                Frames run through selectable HLS white/yellow paint isolation, grayscale, or LAB-CLAHE contrast normalization, Gaussian blur, Canny edge extraction, an interactive 4-point trapezoidal ROI mask, Probabilistic Hough Transform, length-weighted inverse-slope regression, and EMA smoothing. In the browser, you can drag ROI corners directly on the feed, switch between 7 inspection views, inspect live frame telemetry, save uploads in SQLite, and export annotated WebM/PNG outputs.
+              </p>
+
+              <div class="media-strip">
+                <img id="opencv-preview-img" src="assets/opencv_pipeline.png" alt="4-stage OpenCV road isolation and lane detection output">
+                <div class="media-bar">
+                  <div class="img-switcher" role="group" aria-label="Switch OpenCV view">
+                    <button type="button" class="img-switch active" data-img="assets/opencv_pipeline.png">4-Stage Pipeline</button>
+                    <button type="button" class="img-switch" data-img="assets/opencv_composite.png">Corridor Overlay</button>
+                    <button type="button" class="img-switch" data-img="assets/opencv_output.jpg">Dashcam Test Frame</button>
+                  </div>
+                  <button type="button" class="text-btn modal-open-btn" data-modal="modal-opencv">Pipeline notes →</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compact projects -->
+          <article class="project-row reveal" data-categories="web cloud">
+            <div class="project-meta-col">
+              <span class="project-year">2026</span>
+              <span class="project-kind">Web Tool · PyScript</span>
+              <div class="stack-inline">Python · PyScript · HTML/CSS</div>
+            </div>
+            <div class="project-main-col">
+              <h3>Caesar Cipher — Forward &amp; Backward Web Application</h3>
+              <p>
+                A lightweight browser application built with Python and PyScript for encrypting and decrypting text using configurable forward or backward shift keys.
+              </p>
+              <div class="row-actions">
+                <button type="button" class="text-btn modal-open-btn" data-modal="modal-cipher">Try interactive cipher →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row reveal" data-categories="cloud vision">
+            <div class="project-meta-col">
+              <span class="project-year">2026</span>
+              <span class="project-kind">Research Prototype</span>
+              <div class="stack-inline">Biometrics · OpenCV · Cloud Storage</div>
+            </div>
+            <div class="project-main-col">
+              <h3>Intelligent Fingerprint Storage &amp; Management System</h3>
+              <p>
+                Early research prototype exploring optical fingerprint preprocessing (CLAHE, Otsu thresholding, skeletonization, minutiae crossing-number extraction) and neural authentication patterns for cloud storage—forming the basis of my IJARCCE paper and later CloudVault.
+              </p>
+              <div class="row-actions">
+                <a href="https://doi.org/10.17148/IJARCCE.2026.15586" target="_blank" rel="noopener noreferrer" class="text-btn">View published DOI ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Research &amp; Peer Review</h2>
+            <p class="section-sub">Academic writing and manuscript reviewing alongside my undergrad coursework.</p>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <article class="plain-card reveal">
+            <span class="meta-label">Published Paper · May 2026</span>
+            <h3>Intelligent Fingerprint Storage and Management System for Authentication Applications on Cloud Storage</h3>
+            <p>
+              Published in the <em>International Journal of Advanced Research in Computer and Communication Engineering (IJARCCE)</em>, Vol. 15, Issue 5.
+            </p>
+            <p class="mono-line">
+              DOI: <a href="https://doi.org/10.17148/IJARCCE.2026.15586" target="_blank" rel="noopener noreferrer">10.17148/IJARCCE.2026.15586 ↗</a>
+            </p>
+          </article>
+
+          <article class="plain-card reveal">
+            <span class="meta-label">Peer Reviewer · July 2026</span>
+            <h3>Indian Journal of Science and Technology (IJST)</h3>
+            <p>
+              Reviewed submitted research manuscripts on computing and applied AI/ML topics, receiving an official Certificate of Reviewing in July 2026.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section id="background" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Experience &amp; Education</h2>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="list-block reveal">
+            <h3 class="block-title">Internships &amp; Industry Simulations</h3>
+            <div class="entry-item">
+              <div class="entry-top">
+                <strong>Python Development Virtual Internship</strong>
+                <span>Sep 2026</span>
+              </div>
+              <div class="entry-org">QSkill / SR INDIA</div>
+              <p>Completed a virtual internship program focused on Python application development and problem solving.</p>
+            </div>
+            <div class="entry-item">
+              <div class="entry-top">
+                <strong>GenAI-Powered Data Analytics Job Simulation</strong>
+                <span>Jul 2026</span>
+              </div>
+              <div class="entry-org">TATA / Forage</div>
+              <p>Worked through practical tasks covering exploratory data analysis, risk profiling, predictive analytics, business reporting, and AI-assisted analysis.</p>
+            </div>
+          </div>
+
+          <div class="list-block reveal">
+            <h3 class="block-title">Education &amp; Activities</h3>
+            <div class="entry-item">
+              <div class="entry-top">
+                <strong>New Horizon College of Engineering</strong>
+                <span>2025 – 2029</span>
+              </div>
+              <div class="entry-org">Bengaluru, India</div>
+              <p>B.E. in Artificial Intelligence &amp; Machine Learning (Expected Graduation: July 2029).</p>
+            </div>
+            <div class="entry-item">
+              <div class="entry-top">
+                <strong>Other Activities</strong>
+              </div>
+              <ul class="clean-bullets">
+                <li>Research paper reviewer for the Indian Journal of Science and Technology.</li>
+                <li>Participant in Samsung Solve for Tomorrow 2026.</li>
+                <li>Completed the Skill Development Program at NHCE's AICTE IDEA Lab.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & CERTIFICATIONS -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Skills &amp; Credentials</h2>
+          </div>
+        </div>
+
+        <div class="skills-columns reveal">
+          <div>
+            <h3>Languages &amp; Web</h3>
+            <p>Python, Kotlin, Java, C Programming, HTML/CSS, JavaScript, PyScript</p>
+          </div>
+          <div>
+            <h3>AI &amp; Computer Vision</h3>
+            <p>OpenCV, Machine Learning, Deep Learning, Generative AI, Prompt Engineering, Data Analytics, NumPy</p>
+          </div>
+          <div>
+            <h3>Backend &amp; Security</h3>
+            <p>Flask &amp; REST APIs, SQLite, AES-256-CBC, PBKDF2, Shamir Secret Sharing, WebRTC</p>
+          </div>
+          <div>
+            <h3>Mobile &amp; Research</h3>
+            <p>Android / Jetpack Compose, BiometricPrompt, AndroidKeyStore, Technical Writing, Peer Reviewing</p>
+          </div>
+        </div>
+
+        <div class="certs-section reveal">
+          <div class="certs-head">
+            <h3>Certifications &amp; Workshops</h3>
+            <div class="filter-bar" role="group" aria-label="Filter certifications">
+              <button type="button" class="cert-filter-btn active" data-cert-filter="all">All (11)</button>
+              <button type="button" class="cert-filter-btn" data-cert-filter="ai">AI &amp; GenAI</button>
+              <button type="button" class="cert-filter-btn" data-cert-filter="dev">Programming &amp; Android</button>
+              <button type="button" class="cert-filter-btn" data-cert-filter="research">Research &amp; Programs</button>
+            </div>
+          </div>
+
+          <ul class="certs-list">
+            <li class="cert-item" data-cert-cat="ai"><strong>Google Gemini Enterprise Agent Badge</strong> — Google Developer Program</li>
+            <li class="cert-item" data-cert-cat="dev"><strong>Python Programming (40 hours)</strong> — Microsoft via Skill India Digital Hub</li>
+            <li class="cert-item" data-cert-cat="ai"><strong>Introduction to Modern AI</strong> — Cisco Networking Academy / NHCE</li>
+            <li class="cert-item" data-cert-cat="ai"><strong>Elements of AI (2 ECTS credits)</strong> — University of Helsinki / MinnaLearn</li>
+            <li class="cert-item" data-cert-cat="ai"><strong>Prompt Engineering Masterclass</strong> — Great Learning</li>
+            <li class="cert-item" data-cert-cat="dev"><strong>Android Basics with Compose: Introduction to Kotlin</strong> — Google</li>
+            <li class="cert-item" data-cert-cat="dev"><strong>C Training (92.50% score; 2 credits)</strong> — Spoken Tutorial, IIT Bombay / EduPyramids</li>
+            <li class="cert-item" data-cert-cat="ai"><strong>AI Tools &amp; ChatGPT Workshop</strong> — be10x</li>
+            <li class="cert-item" data-cert-cat="research"><strong>Certificate of Reviewing (July 2026)</strong> — Indian Journal of Science and Technology</li>
+            <li class="cert-item" data-cert-cat="research"><strong>Skill Development Program</strong> — Dept. of R&amp;D, AICTE IDEA Lab, NHCE</li>
+            <li class="cert-item" data-cert-cat="research"><strong>Samsung Solve for Tomorrow 2026</strong> — Participant</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact-wrap reveal">
+        <h2>Get in touch</h2>
+        <p class="contact-copy">
+          I'm based in Bengaluru and always open to AI/ML internships, software engineering projects, or research conversations.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:vaasthavanhce@gmail.com" class="btn-solid">vaasthavanhce@gmail.com</a>
+          <button type="button" class="btn-line copy-trigger" data-copy="7483711217">Phone: 7483711217 (copy)</button>
+          <a href="assets/Vaasthava_Resume.pdf" target="_blank" rel="noopener" class="btn-line">Resume PDF ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Vaasthava Sree Sai Reddy N · Bengaluru</span>
+      <div class="footer-links">
+        <a href="https://github.com/Vaasthava" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/vaasthava-sree-sai-reddy-a09b55374" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://doi.org/10.17148/IJARCCE.2026.15586" target="_blank" rel="noopener noreferrer">IJARCCE DOI</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+  <div id="modal-cloudvault" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-cloudvault-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <span class="meta-label">Technical Notes</span>
+      <h3 id="modal-cloudvault-title">CloudVault Architecture</h3>
+      <p class="modal-sub">Built with Python, Flask, SQLite, OpenCV, WebRTC, and native Android (<code>com.example.fss3</code>).</p>
+      <div class="modal-grid">
+        <div class="modal-box">
+          <h4>Face Biometrics &amp; Spoof Checks</h4>
+          <p>Compares 128-D facial embeddings with skin-mass oval isolation and a CLAHE + LBP + ORB fallback. Runs Laplacian focus variance, HSV saturation depth, 160×160 2D FFT spectral ratio, and Eye Aspect Ratio (EAR) blink checks to catch photo or screen replay spoofs.</p>
+        </div>
+        <div class="modal-box">
+          <h4>Reed-Solomon Fuzzy Key Binding</h4>
+          <p>Uses a Code-Offset Fuzzy Extractor combining an outer <code>RS(32,16)</code> decoder over <code>GF(256)</code> with a 9× inner repetition code across 2,304 hyperplane projections, deriving encryption keys via 100k-round PBKDF2-HMAC-SHA256.</p>
+        </div>
+        <div class="modal-box">
+          <h4>2-of-3 Shamir &amp; Erasure Shards</h4>
+          <p>Encrypts uploads with AES-256-CBC, masks the payload with an ephemeral key split via (2,3) Shamir Secret Sharing, and stores data + parity across <code>node_alpha</code>, <code>node_beta</code>, and <code>node_gamma</code> so any 2 nodes can rebuild the file.</p>
+        </div>
+        <div class="modal-box">
+          <h4>Privacy Shield, Duress &amp; Android</h4>
+          <p>Blurs the dashboard when 2+ faces appear behind you, wipes RAM session keys if you step away, offers a domain-separated decoy vault under coercion, sends Trap-Cam SMTP alerts on 3 failed attempts, and pairs with an Android <code>BiometricPrompt</code> app via QR.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-opencv" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-opencv-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <span class="meta-label">Pipeline Notes</span>
+      <h3 id="modal-opencv-title">Road Region Isolation &amp; Lane Detection</h3>
+      <p class="modal-sub">Core vision module (<code>road.py</code>) paired with a Flask &amp; SQLite web workbench (<code>app.py</code>, <code>db.py</code>).</p>
+      <img src="assets/opencv_pipeline.png" alt="4-stage OpenCV pipeline visualization" class="modal-hero-img">
+      <div class="modal-grid">
+        <div class="modal-box">
+          <h4>Pre-Filtering &amp; Edges</h4>
+          <p>Supports <code>hls_combined</code> (isolating white and yellow lane paint), <code>grayscale</code>, and LAB-space <code>CLAHE</code> contrast enhancement before Gaussian blur and Canny edge extraction.</p>
+        </div>
+        <div class="modal-box">
+          <h4>Trapezoidal ROI &amp; Hough Fit</h4>
+          <p>Masks edges to the forward trapezoidal road area, detects line segments via <code>cv2.HoughLinesP</code>, rejects slope outliers around the weighted median inverse slope, and stabilizes left/right lane overlays with temporal EMA smoothing.</p>
+        </div>
+        <div class="modal-box">
+          <h4>Interactive Calibration UI</h4>
+          <p>Lets users drag the 4 ROI polygon handles directly over the video feed, toggle 7 inspection modes, apply Daylight/Shadows/Night presets, and monitor live per-frame telemetry.</p>
+        </div>
+        <div class="modal-box">
+          <h4>SQLite Storage &amp; Export</h4>
+          <p>Saves uploaded clips, JPEG thumbnails, SHA-256 hashes, and tuned configurations in <code>roadline_media.db</code> and exports processed results as <code>.webm</code> or <code>.png</code>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-cipher" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-cipher-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel modal-panel-sm">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <span class="meta-label">Live Demo</span>
+      <h3 id="modal-cipher-title">Caesar Cipher</h3>
+      <p class="modal-sub">Interactive browser version of my Python/PyScript Caesar cipher tool.</p>
+      <div class="cipher-widget">
+        <label for="cipher-input">Input text</label>
+        <input id="cipher-input" type="text" value="Hello AI World!" placeholder="Enter message...">
+        <div class="cipher-row">
+          <div>
+            <label for="cipher-shift">Shift key</label>
+            <input id="cipher-shift" type="number" value="3" min="0" max="25">
+          </div>
+          <div>
+            <label for="cipher-mode">Direction</label>
+            <select id="cipher-mode">
+              <option value="forward">Forward (Encrypt)</option>
+              <option value="backward">Backward (Decrypt)</option>
+            </select>
+          </div>
+        </div>
+        <div class="cipher-output-box">
+          <span class="meta-label">Result</span>
+          <code id="cipher-output">Khoor DL Zruog!</code>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
